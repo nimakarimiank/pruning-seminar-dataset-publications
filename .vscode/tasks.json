@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run grain.py",
+			"type": "shell",
+			"command": "/opt/homebrew/bin/python3",
+			"args": [
+				"/Users/justice/Documents/Seminar/dataset/grain.py"
+			],
+			"group": "build"
+		}
+	]
+}
